@@ -1,0 +1,21 @@
+<!-- Experiment 10: Cloud Computing Basics (PaaS-type Static Web Hosting Activity) -->
+<!DOCTYPE html>
+<html>
+<head><title>FoCS Cloud Lab</title></head>
+<body>
+  <h1>Hello from the cloud!</h1>
+  <p>Deployed using a platform service.</p>
+</body>
+</html>
+
+<!--
+--- Deployment & Cloud CLI Commands ---
+mkdir site && cd site
+git init -q && git add index.html && git commit -q -m "Add home page"
+git remote add origin https://github.com/Harsh0952/Harsh0952.github.io.git
+git push -u origin main
+curl -I https://Harsh0952.github.io
+
+gcloud compute instances list
+gcloud compute instances describe focs-vm --format="value(machineType.basename(),status)"
+-->
